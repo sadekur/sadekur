@@ -361,6 +361,27 @@ I enjoy sharpening my problem-solving skills and applying algorithmic thinking t
 
 ---
 
+## 🤖 AI Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [my-mcp-server](https://github.com/sadekur/my-mcp-server) | MCP server that lets Claude and other AI assistants read Google Calendar events by date | Node.js, MCP SDK, zod |
+| [content-mood-analyzer](https://github.com/sadekur/content-mood-analyzer) | WordPress plugin: keyword-based content mood scoring with optional AI-assisted keyword research | PHP, React, Cloudflare Workers |
+| [mockgenie](https://github.com/sadekur/mockgenie) | Generate and edit AI images inside the WordPress Media Library | PHP, WordPress |
+| [ai-image-generator](https://github.com/sadekur/ai-image-generator) | Text-to-image app with a community feed | MERN, Pollinations API, Cloudinary |
+
+### 🗺️ AI Roadmap Progress
+
+- [ ] Python + FastAPI foundations
+- [ ] LLM APIs done right — streaming, structured output, cost tracking
+- [ ] RAG — bilingual (Bangla/English) Q&A over WordPress content, with citations
+- [ ] Tool-calling agents
+- [ ] A real WordPress MCP server
+- [ ] Evals & AI safety in CI
+- [ ] Production AI — Docker, queues, monitoring
+
+---
+
 ## 📚 Currently Learning
 
 - **🤖 Agentic AI & AI Agents**
