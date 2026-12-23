@@ -124,7 +124,7 @@ I am passionate about continuous learning, software architecture, clean code, an
         <li><b>Storefront</b> with search, filters, guest checkout and order tracking.</li>
         <li><b>Stock reserved atomically</b> at checkout, so two buyers can't both get the last item.</li>
         <li><b>Cash on delivery</b> and <b>SSLCommerz</b> online payments, with refunds.</li>
-        <li><b>Courier integration</b> for parcel booking and status, plus cash-on-delivery reconciliation.</li>
+        <li><b>Courier integration</b> (<b>Pathao</b>, <b>Steadfast</b>) for parcel booking and status, plus cash-on-delivery reconciliation.</li>
         <li><b>Returns, exchanges and warranty</b>, invoices and parcel labels.</li>
         <li><b>Admin panel</b> with staff roles and permissions, and sales and profit reports with CSV export.</li>
       </ul>
@@ -147,6 +147,8 @@ I am passionate about continuous learning, software architecture, clean code, an
         <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
         <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
         <img src="https://img.shields.io/badge/SSLCommerz-1D4ED8?style=flat-square" />
+        <img src="https://img.shields.io/badge/Pathao_Courier-E83330?style=flat-square" />
+        <img src="https://img.shields.io/badge/Steadfast_Courier-00A67E?style=flat-square" />
         <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
         <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
         <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
