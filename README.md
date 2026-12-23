@@ -101,6 +101,62 @@ I am passionate about continuous learning, software architecture, clean code, an
 
 <br/>
 
+### 🛍️ [E-Commerce Platform](https://ecommerce-platform-test.vercel.app) — Online Shop & Order Management for Bangladesh
+
+<p align="center">
+  <a href="https://ecommerce-platform-test.vercel.app">
+    <img src="assets/ecommerce-platform-banner.svg" alt="E-Commerce Platform — a complete online shop for Bangladesh, from checkout to courier cash" width="100%" />
+  </a>
+</p>
+
+<table>
+  <tr>
+    <td width="120" align="center" valign="middle">
+      <a href="https://ecommerce-platform-test.vercel.app"><img src="assets/ecommerce-platform-icon.svg" alt="E-Commerce Platform" width="96" /></a>
+    </td>
+    <td valign="middle">
+      <p>
+        A <b>single-vendor online shop</b> for the Bangladeshi market, with the full back office behind it:
+        storefront, orders, payments, couriers, returns and reports. Built with <b>Next.js + Express +
+        PostgreSQL (Prisma)</b> in one <b>TypeScript</b> codebase with shared <b>Zod</b> rules.
+      </p>
+      <ul>
+        <li><b>Storefront</b> with search, filters, guest checkout and order tracking.</li>
+        <li><b>Stock reserved atomically</b> at checkout, so two buyers can't both get the last item.</li>
+        <li><b>Cash on delivery</b> and <b>SSLCommerz</b> online payments, with refunds.</li>
+        <li><b>Courier integration</b> for parcel booking and status, plus cash-on-delivery reconciliation.</li>
+        <li><b>Returns, exchanges and warranty</b>, invoices and parcel labels.</li>
+        <li><b>Admin panel</b> with staff roles and permissions, and sales and profit reports with CSV export.</li>
+      </ul>
+      <p>
+        In active development. The live demo is a test copy: payments and couriers run in sandbox mode.
+      </p>
+      <p>
+        <a href="https://ecommerce-platform-test.vercel.app"><img src="https://img.shields.io/badge/Live_demo-ecommerce--platform--test.vercel.app-2DD4BF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+        <img src="https://img.shields.io/badge/Role-Full--Stack_Developer-FB923C?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Progressive_Byte-Private_repo-6B7280?style=for-the-badge" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
+        <img src="https://img.shields.io/badge/SSLCommerz-1D4ED8?style=flat-square" />
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 ### 🔄 [FlowSync](https://flowsync-eight.vercel.app) — Real-Time Team Collaboration Platform
 
 <p align="center">

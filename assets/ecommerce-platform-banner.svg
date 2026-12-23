@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="E-Commerce Platform — a complete online shop for Bangladesh, from checkout to courier cash.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.12" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.95" r="0.55">
+      <stop offset="0" stop-color="#FB923C" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="420" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#grid)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#glow1)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#glow2)"/>
+  <rect x="72" y="64" width="64" height="6" rx="3" fill="url(#accentBar)"/>
+  <text x="150" y="72" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#2DD4BF" letter-spacing="2">FULL-STACK · SINGLE-VENDOR SHOP</text>
+  <text x="72" y="150" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#F0F6FC" letter-spacing="-1.5">E-Commerce Platform</text>
+  <text x="74" y="204" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#C9D1D9" >A complete online shop for Bangladesh,</text>
+  <text x="74" y="234" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#C9D1D9" >from checkout to courier cash.</text>
+  <rect x="72" y="300" width="84" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"/><text x="114.0" y="321" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="middle">Next.js</text>
+  <rect x="166" y="300" width="84" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"/><text x="208.0" y="321" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="middle">Express</text>
+  <rect x="260" y="300" width="109" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"/><text x="314.5" y="321" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="middle">PostgreSQL</text>
+  <rect x="379" y="300" width="75" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"/><text x="416.5" y="321" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="middle">Prisma</text>
+  <rect x="464" y="300" width="109" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"/><text x="518.5" y="321" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="middle">SSLCommerz</text>
+  <g filter="url(#shadow)"><rect x="770" y="62" width="440" height="300" rx="14" fill="#0B1220" stroke="#30363D"/><rect x="770" y="62" width="440" height="38" rx="14" fill="#161B22"/><rect x="770" y="86" width="440" height="14" fill="#161B22"/><circle cx="792" cy="81" r="6" fill="#FF5F56"/><circle cx="812" cy="81" r="6" fill="#FFBD2E"/><circle cx="832" cy="81" r="6" fill="#27C93F"/><text x="990.0" y="86" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8B949E">shop admin · orders</text></g>
+  <rect x="790" y="114" width="128" height="62" rx="10" fill="#161B22" stroke="#30363D"/><text x="802" y="135" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B949E" >Orders</text><text x="802" y="161" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2DD4BF" >128</text>
+  <rect x="926" y="114" width="128" height="62" rx="10" fill="#161B22" stroke="#30363D"/><text x="938" y="135" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B949E" >Net sales</text><text x="938" y="161" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2DD4BF" >৳ 96,400</text>
+  <rect x="1062" y="114" width="128" height="62" rx="10" fill="#161B22" stroke="#30363D"/><text x="1074" y="135" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B949E" >With couriers</text><text x="1074" y="161" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FB923C" >৳ 31,250</text>
+  <rect x="790" y="188" width="400" height="34" rx="8" fill="#161B22" stroke="#30363D"/><text x="804" y="210" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#F0F6FC" >#1042</text><text x="864" y="210" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8B949E" >Cash on delivery</text><rect x="1086" y="195" width="92" height="20" rx="10" fill="#2DD4BF" fill-opacity="0.18" stroke="#2DD4BF"/><text x="1132" y="209" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2DD4BF" text-anchor="middle">CONFIRMED</text>
+  <rect x="790" y="230" width="400" height="34" rx="8" fill="#161B22" stroke="#30363D"/><text x="804" y="252" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#F0F6FC" >#1041</text><text x="864" y="252" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8B949E" >SSLCommerz · paid</text><rect x="1086" y="237" width="92" height="20" rx="10" fill="#FB923C" fill-opacity="0.18" stroke="#FB923C"/><text x="1132" y="251" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FB923C" text-anchor="middle">SHIPPED</text>
+  <rect x="790" y="272" width="400" height="34" rx="8" fill="#161B22" stroke="#30363D"/><text x="804" y="294" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#F0F6FC" >#1040</text><text x="864" y="294" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8B949E" >Cash on delivery</text><rect x="1086" y="279" width="92" height="20" rx="10" fill="#4ADE80" fill-opacity="0.18" stroke="#4ADE80"/><text x="1132" y="293" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#4ADE80" text-anchor="middle">DELIVERED</text>
+  <rect x="790" y="318" width="400" height="28" rx="14" fill="url(#accentBar)"/><text x="990" y="337" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0D1117" text-anchor="middle">Book parcels with courier</text>
+  <rect x="0.5" y="0.5" width="1279" height="419" rx="22" fill="none" stroke="#30363D"/>
+</svg>
