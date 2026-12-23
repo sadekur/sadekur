@@ -129,7 +129,7 @@ I am passionate about continuous learning, software architecture, clean code, an
         <li><b>Admin panel</b> with staff roles and permissions, and sales and profit reports with CSV export.</li>
       </ul>
       <p>
-        In active development. The live demo is a test copy: payments and couriers run in sandbox mode.
+        In active development. The live demo is a test copy: no real payments or parcels.
       </p>
       <p>
         <a href="https://ecommerce-platform-test.vercel.app"><img src="https://img.shields.io/badge/Live_demo-ecommerce--platform--test.vercel.app-2DD4BF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
