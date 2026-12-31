@@ -194,7 +194,7 @@ I am passionate about continuous learning, software architecture, clean code, an
       </ul>
       <p>
         Built with <b>Next.js, Express, TypeScript, PostgreSQL (Prisma), Redis and the Gemini API</b>, deployed on
-        <b>Vercel</b>. The agent is in the source code now and is coming to the live demo next.
+        <b>Vercel</b>.
       </p>
       <p>
         <a href="https://github.com/sadekur/flowSync"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
