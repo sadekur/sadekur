@@ -18,7 +18,7 @@ I am passionate about continuous learning, software architecture, clean code, an
 
 ### 🌟 Key Specializations
 - **Full-Stack Web Development**
-- **AI Agent Development** (tool calling, RAG, human approval, evals)
+- **Agentic AI Integration** (AI agents, tool calling, RAG, human approval, evals)
 - **WordPress Plugin Development** (Custom, modular & scalable)
 - **React.js & Next.js Applications**
 - **MERN Stack Development**
@@ -37,7 +37,7 @@ I am passionate about continuous learning, software architecture, clean code, an
 |--------|-------------|
 | **Frontend** | HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), TypeScript, React.js, Next.js, Redux Toolkit |
 | **Backend** | PHP (OOP), Node.js (Express.js), Socket.IO |
-| **AI Engineering** | AI Agents, LLM Tool Calling, RAG, Embeddings, Vector Search (pgvector), LLM Evals, Google Gemini API, MCP |
+| **AI Engineering** | Agentic AI, AI Agents, LLM Tool Calling, RAG, Embeddings, Vector Search (pgvector), LLM Evals, Google Gemini API, MCP |
 | **Database** | MySQL, PostgreSQL (Prisma), MongoDB (Mongoose), Redis |
 | **CMS** | WordPress (Plugin & Theme Development), Headless WordPress |
 | **APIs** | REST APIs, WebSockets, JWT Authentication, Transactional Email (SMTP) |
@@ -161,11 +161,11 @@ I am passionate about continuous learning, software architecture, clean code, an
 
 <br/>
 
-### 🔄 [FlowSync](https://flowsync-eight.vercel.app) — Real-Time Team Collaboration Platform
+### 🔄 [FlowSync](https://flowsync-eight.vercel.app) — Real-Time Team Collaboration with Agentic AI
 
 <p align="center">
   <a href="https://flowsync-eight.vercel.app">
-    <img src="assets/flowsync-banner.svg" alt="FlowSync — real-time team collaboration: chat, tasks, presence and notifications" width="100%" />
+    <img src="assets/flowsync-banner.svg" alt="FlowSync — real-time team collaboration with agentic AI: chat, tasks, presence and an AI agent" width="100%" />
   </a>
 </p>
 
@@ -176,25 +176,25 @@ I am passionate about continuous learning, software architecture, clean code, an
     </td>
     <td valign="middle">
       <p>
-        A <b>real-time team collaboration platform</b>: workspaces, projects and tasks, with live
-        <b>chat, typing indicators, online presence and notifications</b> on top. Built with
-        <b>Next.js (App Router) + Express + Socket.IO</b>, PostgreSQL (Prisma) for data and Redis for everything shared.
+        A <b>real-time team collaboration platform with agentic AI built in</b>. Teams run their workspaces, projects
+        and tasks with live <b>chat, presence and notifications</b>, and an <b>AI agent</b> works alongside them on the
+        same data, under the same access rules.
       </p>
+      <ul>
+        <li><b>Agentic AI:</b> the agent decides which tools to use, reads the team's real tasks, and answers in the
+          app or as <code>@agent</code> in the project chat. The <a href="https://github.com/sadekur/flowSync/tree/master/backend/src/agent">agent loop</a> is handwritten, without a framework.</li>
+        <li><b>Human in the loop:</b> it proposes creating, changing or deleting tasks; nothing is saved until a person approves.</li>
+        <li><b>RAG:</b> finds tasks and earlier answers by meaning, in English and Bangla, with embeddings and <b>pgvector</b>
+          inside the same PostgreSQL.</li>
+        <li><b>Real-time:</b> <b>Socket.IO</b> with a <b>Redis adapter</b>, so several backend instances can run side by side.</li>
+        <li><b>Security:</b> JWT in httpOnly cookies, <b>CSRF</b> protection, membership re-checked on every socket write,
+          rate limits in Redis.</li>
+        <li><b>Quality:</b> <b>229 Vitest tests</b> for the code, and a
+          <a href="https://github.com/sadekur/flowSync/tree/update/backend/evals"><b>25-question eval</b></a> for the real AI model.</li>
+      </ul>
       <p>
-        Auth is <b>JWT in httpOnly cookies</b> with double-submit <b>CSRF</b> protection, and the same cookie
-        authenticates the Socket.IO handshake. <b>Password reset by email</b> (Nodemailer over Brevo SMTP) uses
-        single-use, hashed, expiring tokens and signs out every session. Membership is re-checked on <b>every</b> socket write, presence and
-        rate limits live in <b>Redis</b>, and the <b>Socket.IO Redis adapter</b> lets any number of backend
-        instances run side by side. Covered by <b>229 Vitest tests</b>, including reconnect tests that drive the
-        real Redux store against the real server. Deployed on <b>Vercel</b> as one project with two services
-        (Next.js + Express/Socket.IO over WebSockets), with Neon PostgreSQL and Upstash Redis.
-      </p>
-      <p>
-        🤖 <b>AI agent</b> (<a href="https://github.com/sadekur/flowSync/tree/master/backend/src/agent">code</a>, not on the live demo yet): answers questions about the team's tasks
-        and prepares changes, which are saved only after the user <b>approves</b> them. The agent loop is handwritten,
-        without a framework: <b>tool calling</b>, short-term memory, <b>meaning-based search (RAG) with pgvector</b> in
-        English and Bangla, and <code>@agent</code> in the team chat. Checked by a <a href="https://github.com/sadekur/flowSync/tree/update/backend/evals"><b>25-question eval</b></a> against the
-        real model.
+        Built with <b>Next.js, Express, TypeScript, PostgreSQL (Prisma), Redis and the Gemini API</b>, deployed on
+        <b>Vercel</b>. The agent is in the source code now and is coming to the live demo next.
       </p>
       <p>
         <a href="https://github.com/sadekur/flowSync"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -435,7 +435,7 @@ I enjoy sharpening my problem-solving skills and applying algorithmic thinking t
 
 | Project | What it does | Stack |
 |---|---|---|
-| [FlowSync AI agent](https://github.com/sadekur/flowSync/tree/master/backend/src/agent) | Agent inside a team app: answers from its tasks, proposes changes for approval, searches by meaning | TypeScript, Gemini API, pgvector, Prisma |
+| [FlowSync](https://github.com/sadekur/flowSync/tree/master/backend/src/agent) | Team collaboration platform with agentic AI built in: answers from real tasks, proposes changes for approval, searches by meaning | TypeScript, Gemini API, pgvector, Prisma |
 | [my-mcp-server](https://github.com/sadekur/my-mcp-server) | MCP server that lets Claude and other AI assistants read Google Calendar events by date | Node.js, MCP SDK, zod |
 | [content-mood-analyzer](https://github.com/sadekur/content-mood-analyzer) | WordPress plugin: keyword-based content mood scoring with optional AI-assisted keyword research | PHP, React, Cloudflare Workers |
 | [mockgenie](https://github.com/sadekur/mockgenie) | Generate and edit AI images inside the WordPress Media Library | PHP, WordPress |
