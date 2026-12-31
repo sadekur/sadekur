@@ -18,6 +18,7 @@ I am passionate about continuous learning, software architecture, clean code, an
 
 ### 🌟 Key Specializations
 - **Full-Stack Web Development**
+- **AI Agent Development** (tool calling, RAG, human approval, evals)
 - **WordPress Plugin Development** (Custom, modular & scalable)
 - **React.js & Next.js Applications**
 - **MERN Stack Development**
@@ -36,7 +37,8 @@ I am passionate about continuous learning, software architecture, clean code, an
 |--------|-------------|
 | **Frontend** | HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), TypeScript, React.js, Next.js, Redux Toolkit |
 | **Backend** | PHP (OOP), Node.js (Express.js), Socket.IO |
-| **Database** | MySQL, MongoDB (Mongoose), Redis |
+| **AI Engineering** | AI Agents, LLM Tool Calling, RAG, Embeddings, Vector Search (pgvector), LLM Evals, Google Gemini API, MCP |
+| **Database** | MySQL, PostgreSQL (Prisma), MongoDB (Mongoose), Redis |
 | **CMS** | WordPress (Plugin & Theme Development), Headless WordPress |
 | **APIs** | REST APIs, WebSockets, JWT Authentication, Transactional Email (SMTP) |
 | **DevOps** | GitHub Actions, CI/CD, PM2, VPS Deployment, Vercel |
@@ -176,16 +178,23 @@ I am passionate about continuous learning, software architecture, clean code, an
       <p>
         A <b>real-time team collaboration platform</b>: workspaces, projects and tasks, with live
         <b>chat, typing indicators, online presence and notifications</b> on top. Built with
-        <b>Next.js (App Router) + Express + Socket.IO</b>, MongoDB for data and Redis for everything shared.
+        <b>Next.js (App Router) + Express + Socket.IO</b>, PostgreSQL (Prisma) for data and Redis for everything shared.
       </p>
       <p>
         Auth is <b>JWT in httpOnly cookies</b> with double-submit <b>CSRF</b> protection, and the same cookie
         authenticates the Socket.IO handshake. <b>Password reset by email</b> (Nodemailer over Brevo SMTP) uses
         single-use, hashed, expiring tokens and signs out every session. Membership is re-checked on <b>every</b> socket write, presence and
         rate limits live in <b>Redis</b>, and the <b>Socket.IO Redis adapter</b> lets any number of backend
-        instances run side by side. Covered by <b>141 Vitest tests</b>, including reconnect tests that drive the
+        instances run side by side. Covered by <b>229 Vitest tests</b>, including reconnect tests that drive the
         real Redux store against the real server. Deployed on <b>Vercel</b> as one project with two services
-        (Next.js + Express/Socket.IO over WebSockets), with Atlas and Upstash Redis in the same region.
+        (Next.js + Express/Socket.IO over WebSockets), with Neon PostgreSQL and Upstash Redis.
+      </p>
+      <p>
+        🤖 <b>AI agent</b> (<a href="https://github.com/sadekur/flowSync/tree/master/backend/src/agent">code</a>, not on the live demo yet): answers questions about the team's tasks
+        and prepares changes, which are saved only after the user <b>approves</b> them. The agent loop is handwritten,
+        without a framework: <b>tool calling</b>, short-term memory, <b>meaning-based search (RAG) with pgvector</b> in
+        English and Bangla, and <code>@agent</code> in the team chat. Checked by a <a href="https://github.com/sadekur/flowSync/tree/update/backend/evals"><b>25-question eval</b></a> against the
+        real model.
       </p>
       <p>
         <a href="https://github.com/sadekur/flowSync"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -198,7 +207,10 @@ I am passionate about continuous learning, software architecture, clean code, an
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
         <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+        <img src="https://img.shields.io/badge/pgvector_%28RAG%29-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
         <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
         <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
         <img src="https://img.shields.io/badge/Nodemailer-22B573?style=flat-square" />
@@ -423,6 +435,7 @@ I enjoy sharpening my problem-solving skills and applying algorithmic thinking t
 
 | Project | What it does | Stack |
 |---|---|---|
+| [FlowSync AI agent](https://github.com/sadekur/flowSync/tree/master/backend/src/agent) | Agent inside a team app: answers from its tasks, proposes changes for approval, searches by meaning | TypeScript, Gemini API, pgvector, Prisma |
 | [my-mcp-server](https://github.com/sadekur/my-mcp-server) | MCP server that lets Claude and other AI assistants read Google Calendar events by date | Node.js, MCP SDK, zod |
 | [content-mood-analyzer](https://github.com/sadekur/content-mood-analyzer) | WordPress plugin: keyword-based content mood scoring with optional AI-assisted keyword research | PHP, React, Cloudflare Workers |
 | [mockgenie](https://github.com/sadekur/mockgenie) | Generate and edit AI images inside the WordPress Media Library | PHP, WordPress |
@@ -433,7 +446,7 @@ I enjoy sharpening my problem-solving skills and applying algorithmic thinking t
 - [ ] Python + FastAPI foundations
 - [ ] LLM APIs done right — streaming, structured output, cost tracking
 - [ ] RAG — bilingual (Bangla/English) Q&A over WordPress content, with citations
-- [ ] Tool-calling agents
+- [x] Tool-calling agents ([FlowSync](https://github.com/sadekur/flowSync/tree/master/backend/src/agent))
 - [ ] A real WordPress MCP server
 - [ ] Evals & AI safety in CI
 - [ ] Production AI — Docker, queues, monitoring
