@@ -186,10 +186,13 @@ I am passionate about continuous learning, software architecture, clean code, an
         <li><b>Human in the loop:</b> it proposes creating, changing or deleting tasks; nothing is saved until a person approves.</li>
         <li><b>RAG:</b> finds tasks and earlier answers by meaning, in English and Bangla, with embeddings and <b>pgvector</b>
           inside the same PostgreSQL.</li>
+        <li><b>MCP server:</b> other AI apps, such as Claude Code, can
+          <a href="https://github.com/sadekur/flowSync/tree/update/backend/src/mcp">read a workspace</a> through the same tools, with a
+          personal, read-only access key.</li>
         <li><b>Real-time:</b> <b>Socket.IO</b> with a <b>Redis adapter</b>, so several backend instances can run side by side.</li>
         <li><b>Security:</b> JWT in httpOnly cookies, <b>CSRF</b> protection, membership re-checked on every socket write,
           rate limits in Redis.</li>
-        <li><b>Quality:</b> <b>229 Vitest tests</b> for the code, and a
+        <li><b>Quality:</b> <b>243 Vitest tests</b> for the code, and a
           <a href="https://github.com/sadekur/flowSync/tree/update/backend/evals"><b>25-question eval</b></a> for the real AI model.</li>
       </ul>
       <p>
@@ -211,6 +214,7 @@ I am passionate about continuous learning, software architecture, clean code, an
         <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
         <img src="https://img.shields.io/badge/pgvector_%28RAG%29-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
         <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
         <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
         <img src="https://img.shields.io/badge/Nodemailer-22B573?style=flat-square" />
@@ -435,7 +439,7 @@ I enjoy sharpening my problem-solving skills and applying algorithmic thinking t
 
 | Project | What it does | Stack |
 |---|---|---|
-| [FlowSync](https://github.com/sadekur/flowSync/tree/master/backend/src/agent) | Team collaboration platform with agentic AI built in: answers from real tasks, proposes changes for approval, searches by meaning | TypeScript, Gemini API, pgvector, Prisma |
+| [FlowSync](https://github.com/sadekur/flowSync/tree/master/backend/src/agent) | Team collaboration platform with agentic AI built in: answers from real tasks, proposes changes for approval, searches by meaning, and serves other AI apps over MCP | TypeScript, Gemini API, pgvector, MCP SDK, Prisma |
 | [my-mcp-server](https://github.com/sadekur/my-mcp-server) | MCP server that lets Claude and other AI assistants read Google Calendar events by date | Node.js, MCP SDK, zod |
 | [content-mood-analyzer](https://github.com/sadekur/content-mood-analyzer) | WordPress plugin: keyword-based content mood scoring with optional AI-assisted keyword research | PHP, React, Cloudflare Workers |
 | [mockgenie](https://github.com/sadekur/mockgenie) | Generate and edit AI images inside the WordPress Media Library | PHP, WordPress |
